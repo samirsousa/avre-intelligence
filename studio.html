@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AVRE Studio — Sites Profissionais para Empresas</title>
+  <meta name="description" content="Sites profissionais para empresas que ainda não têm presença online. Tenha um site moderno, rápido e estratégico para apresentar sua empresa, gerar confiança e atrair mais clientes." />
+  <meta name="theme-color" content="#07080a" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AVRE Studio — Criação de Sites Profissionais" />
+  <meta property="og:description" content="Sites modernos, rápidos e estratégicos para empresas, lojas e prestadores de serviço." />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-glow ambient-glow--top"></div>
+    <div class="ambient-glow ambient-glow--center"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- 1. HEADER / NAVBAR -->
+  <header class="site-header" id="top">
+    <div class="container navbar">
+      <a href="#top" class="brand" aria-label="AVRE Studio - Página Inicial">
+        <img src="assets/avre-logo.png" alt="AVRE" class="brand-logo" width="98" height="22" decoding="async" />
+        <span class="brand-sub brand-sub--studio">Studio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação Principal">
+        <a href="#beneficios" class="nav-link">Benefícios</a>
+        <a href="#preview" class="nav-link">Projetos</a>
+        <a href="#solucoes" class="nav-link">Soluções</a>
+        <a href="#faq" class="nav-link">Perguntas</a>
+        <a href="#orcamento" class="nav-link">Orçamento</a>
+        <a href="index.html" class="nav-link nav-link--vertical">
+          <span class="vertical-dot" aria-hidden="true"></span>
+          <span>AVRE Intelligence</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#orcamento" class="btn btn-nav-cta">
+          <span>Solicitar Site</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="container mobile-drawer-inner">
+        <a href="#beneficios" class="mobile-nav-link">Benefícios &amp; Diferenciais</a>
+        <a href="#preview" class="mobile-nav-link">Visual Profissional</a>
+        <a href="#solucoes" class="mobile-nav-link">Soluções e Valores</a>
+        <a href="#faq" class="mobile-nav-link">Dúvidas Frequentes</a>
+        <a href="#orcamento" class="mobile-nav-link">Solicitar Orçamento</a>
+        <a href="index.html" class="mobile-nav-link mobile-nav-link--vertical">Ir para AVRE Intelligence (IA no WhatsApp) →</a>
+        <a href="#orcamento" class="btn btn-primary btn-block mobile-cta">Solicitar Meu Site</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-badge-wrap reveal">
+          <div class="eyebrow-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="badge-brand">
+              <img src="assets/avre-logo.png" alt="AVRE" class="inline-logo inline-logo--badge" width="52" height="12" decoding="async" />
+              <span class="badge-brand-sub">Studio</span>
+            </span>
+            <span class="badge-sep" aria-hidden="true">•</span>
+            <span>Criação de Sites Profissionais</span>
+          </div>
+        </div>
+
+        <h1 class="hero-headline reveal">
+          Sites profissionais para empresas que ainda não têm <span class="text-metallic">presença online.</span>
+        </h1>
+
+        <p class="hero-subheadline reveal">
+          Tenha um site moderno, rápido e estratégico para apresentar sua empresa, gerar confiança e atrair mais clientes.
+        </p>
+
+        <div class="hero-cta-group reveal">
+          <a href="#orcamento" class="btn btn-primary btn-lg">
+            <span>Solicitar Meu Site</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#solucoes" class="btn btn-secondary btn-lg">
+            <span>Ver Soluções e Valores</span>
+          </a>
+        </div>
+
+        <!-- Selo de Objetivo AVRE Studio -->
+        <div class="hero-local-seal reveal" aria-label="Objetivo da AVRE Studio">
+          <span class="local-seal-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </span>
+          <span class="local-seal-text">Seu negócio online com visual profissional, navegação moderna e foco em conversão</span>
+        </div>
+
+        <!-- AVRE Studio Notebook Showcase -->
+        <div class="studio-laptop-showcase" id="preview">
+          <div class="studio-notebook-frame">
+            <img
+              src="assets/studio-notebook.png"
+              alt="Notebook exibindo exemplo de site profissional desenvolvido pela AVRE Studio"
+              class="studio-notebook-img"
+              width="1200"
+              height="896"
+              loading="eager"
+              decoding="sync"
+            />
+          </div>
+        </div>
+
+        <!-- Executive Metrics Strip -->
+        <div class="metrics-strip reveal">
+          <div class="metric-item">
+            <span class="metric-number">24h</span>
+            <span class="metric-caption">Sua empresa acessível online todos os dias</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-number">100%</span>
+            <span class="metric-caption">Adaptado para celular, tablet e computador</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-number">R$ 450</span>
+            <span class="metric-caption">Projeto completo no Site Essencial</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BENEFÍCIOS & DIFERENCIAIS AVRE STUDIO -->
+    <section class="pillars-section section-padding" id="beneficios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Por que ter um site AVRE Studio</span>
+          <h2 class="section-title">Mais confiança no primeiro clique. Mais clientes no seu WhatsApp.</h2>
+          <p class="section-description">
+            Criamos sites para empresas, lojas e estabelecimentos que ainda não têm presença digital, com visual profissional, navegação moderna e foco em conversão.
+          </p>
+        </div>
+
+        <div class="studio-bento-grid">
+          <!-- Benefícios -->
+          <article class="studio-bento-card reveal">
+            <div class="studio-bento-head">
+              <div class="pillar-icon-wrap" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                  <polyline points="16 7 22 7 22 13"></polyline>
+                </svg>
+              </div>
+              <div>
+                <span class="studio-bento-eyebrow">Impacto Real</span>
+                <h3 class="pillar-title">Benefícios</h3>
+              </div>
+            </div>
+
+            <ul class="studio-bento-list">
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Mais credibilidade para o seu negócio</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Presença online 24h para seus clientes</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Divulgação profissional dos seus produtos e serviços</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Mais chances de receber contatos e pedidos</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Diferenciais AVRE -->
+          <article class="studio-bento-card studio-bento-card--featured reveal">
+            <div class="studio-bento-head">
+              <div class="pillar-icon-wrap" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="studio-bento-eyebrow">Padrão de Entrega</span>
+                <h3 class="pillar-title">Diferenciais AVRE</h3>
+              </div>
+            </div>
+
+            <ul class="studio-bento-list">
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Layout moderno e personalizado</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Site pensado para celular e computador</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Estrutura ideal para apresentar sua empresa</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Entrega com visual profissional e estratégica</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SOLUÇÕES AVRE STUDIO -->
+    <section class="pricing-section section-padding" id="solucoes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Soluções AVRE Studio</span>
+          <h2 class="section-title">Escolha o formato ideal para colocar sua empresa no ar.</h2>
+          <p class="section-description">
+            Projetos desenvolvidos sob medida, sem modelos genéricos, prontos para você divulgar no Instagram, Google e WhatsApp.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- SITE ESSENCIAL -->
+          <div class="pricing-card reveal">
+            <div class="pricing-card-header">
+              <div class="plan-meta">
+                <span class="plan-name">Site Essencial</span>
+                <span class="plan-tag">Presença Digital</span>
+              </div>
+              <p class="plan-summary">
+                Ideal para quem precisa colocar o negócio no ar com um site bonito, objetivo e profissional.
+              </p>
+              <div class="plan-price-wrap">
+                <span class="currency">R$</span>
+                <span class="price-value">450</span>
+                <span class="price-period">/projeto</span>
+              </div>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <ul class="plan-features" aria-label="Recursos do Site Essencial">
+              <li>
+                <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Página profissional para apresentar o negócio</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Seções institucionais e de contato</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Design responsivo</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Estrutura clara e objetiva</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Entrega pronta para divulgação</span>
+              </li>
+            </ul>
+
+            <div class="pricing-card-footer">
+              <a
+                href="#orcamento"
+                class="btn btn-primary btn-block btn-lg"
+                data-studio-plan="Site Essencial (R$ 450/projeto)"
+              >
+                <span>Solicitar Site Essencial</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <span class="plan-guarantee-microcopy">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                Criação assistida • Projeto sob medida • Atendimento personalizado
+              </span>
+            </div>
+          </div>
+
+          <!-- SITE PRO -->
+          <div class="pricing-card pricing-card--growth reveal">
+            <div class="growth-ribbon">Mais Destaque</div>
+            <div class="pricing-card-header">
+              <div class="plan-meta">
+                <span class="plan-name">Site Pro</span>
+                <span class="plan-tag plan-tag--blue">Estrutura Reforçada</span>
+              </div>
+              <p class="plan-summary">
+                Para negócios que querem uma apresentação mais completa, com mais impacto visual e estrutura reforçada.
+              </p>
+              <div class="plan-price-wrap">
+                <span class="price-value price-value--consult">Sob consulta</span>
+              </div>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <ul class="plan-features" aria-label="Recursos do Site Pro">
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Tudo do Site Essencial</strong> com estrutura expandida</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Mais seções e apresentação mais completa</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Visual mais estratégico para conversão</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Organização ideal para serviços, produtos ou portfólio</span>
+              </li>
+              <li>
+                <svg class="check-icon check-icon--blue" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Ajustes visuais mais avançados</span>
+              </li>
+            </ul>
+
+            <div class="pricing-card-footer">
+              <a
+                href="#orcamento"
+                class="btn btn-growth btn-block btn-lg"
+                data-studio-plan="Site Pro (Sob consulta)"
+              >
+                <span>Solicitar Orçamento Site Pro</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <span class="plan-guarantee-microcopy">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                Criação assistida • Projeto sob medida • Atendimento personalizado
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERGUNTAS FREQUENTES AVRE STUDIO -->
+    <section class="faq-section section-padding" id="faq">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Perguntas Frequentes</span>
+          <h2 class="section-title">Como funciona a criação do seu site na AVRE Studio.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item active">
+            <button class="faq-question" aria-expanded="true">
+              <span class="faq-question-text"><span class="faq-num">01</span>O valor de R$ 450 do Site Essencial é pagamento único?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Sim. O <strong>Site Essencial (R$ 450/projeto)</strong> é cobrado por projeto criado, com entrega completa e pronta para divulgação. Caso você queira domínio próprio (`.com.br`), orientamos todo o processo passo a passo.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text"><span class="faq-num">02</span>Não tenho os textos prontos. A AVRE ajuda a montar o conteúdo?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Sim! Nossa criação é 100% assistida. Você nos conta o que sua empresa faz, seus serviços e diferenciais pelo WhatsApp, e nós estruturamos o layout e a comunicação de forma clara, profissional e persuasiva.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text"><span class="faq-num">03</span>O site funciona bem no celular e com botão direto para o meu WhatsApp?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Com certeza. Todos os sites da AVRE Studio são pensados primeiro para a experiência no celular e no computador, com carregamento rápido e botões estratégicos levando o visitante direto para o seu WhatsApp comercial.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text"><span class="faq-num">04</span>Qual o prazo médio de entrega do meu site?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                No <strong>Site Essencial</strong>, a entrega é ágil — geralmente entre 3 e 5 dias úteis após o alinhamento das informações da sua empresa. Para o <strong>Site Pro</strong>, definimos o cronograma de acordo com a quantidade de seções e personalizações desejadas.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text"><span class="faq-num">05</span>Posso combinar o meu site com a IA no WhatsApp da AVRE Intelligence?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Sim! Essa é a combinação mais forte para gerar vendas: o site da <strong>AVRE Studio</strong> passa credibilidade imediata e atrai clientes, enquanto a <strong>AVRE Intelligence</strong> responde quem chega no seu WhatsApp 24 horas por dia em segundos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PEDIDO DE CRIAÇÃO DE SITE / ORÇAMENTO -->
+    <section class="contact-section section-padding" id="orcamento">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-copy">
+            <span class="section-eyebrow">Solicite Seu Projeto</span>
+            <h2 class="contact-title">Vamos tirar o site da sua empresa do papel?</h2>
+            <p class="contact-desc">
+              Preencha os dados ao lado para enviar seu pedido direto para o nosso WhatsApp ou fale agora mesmo com nossa equipe para receber uma proposta sob medida.
+            </p>
+
+            <div class="contact-direct-links">
+              <a href="https://wa.me/5521979284282?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20a%20cria%C3%A7%C3%A3o%20de%20um%20site%20com%20a%20AVRE%20Studio." target="_blank" rel="noopener noreferrer" class="contact-pill">
+                <span class="pill-label">WhatsApp Direto</span>
+                <span class="pill-value">(21) 97928-4282 — Falar Agora →</span>
+              </a>
+              <a href="mailto:contato.avreintelligence@gmail.com" class="contact-pill">
+                <span class="pill-label">E-mail Corporativo</span>
+                <span class="pill-value">contato.avreintelligence@gmail.com</span>
+              </a>
+              <a href="index.html" class="contact-pill">
+                <span class="pill-label">Outra Vertente AVRE</span>
+                <span class="pill-value">Conhecer a AVRE Intelligence (IA no WhatsApp) →</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="studioOrderForm" novalidate>
+            <h3 class="form-title">Pedir Criação de Site</h3>
+
+            <div class="form-group">
+              <label for="studioCompany">Nome da Empresa ou Negócio</label>
+              <input type="text" id="studioCompany" name="studioCompany" placeholder="Ex.: Clínica Prime / Loja Estilo" autocomplete="organization" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studioName">Seu Nome</label>
+                <input type="text" id="studioName" name="studioName" placeholder="Seu nome completo" autocomplete="name" required />
+              </div>
+              <div class="form-group">
+                <label for="studioPhone">Seu WhatsApp</label>
+                <input type="tel" id="studioPhone" name="studioPhone" placeholder="(21) 99999-9999" inputmode="tel" autocomplete="tel" maxlength="15" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="studioPlan">Solução Desejada</label>
+              <div class="select-wrapper">
+                <select id="studioPlan" name="studioPlan">
+                  <option value="Site Essencial (R$ 450/projeto)">Site Essencial — R$ 450/projeto</option>
+                  <option value="Site Pro (Sob consulta)">Site Pro — Sob consulta</option>
+                  <option value="Combo AVRE (Site + IA no WhatsApp)">Combo AVRE — Site + IA no WhatsApp</option>
+                </select>
+                <svg class="select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="studioDetails">Sobre o seu negócio (opcional)</label>
+              <textarea id="studioDetails" name="studioDetails" rows="3" placeholder="Conte brevemente o ramo da sua empresa e o que gostaria no site..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              <span>Enviar Pedido no WhatsApp</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+            <p class="form-feedback" id="studioFormFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. RODAPÉ CORPORATIVO -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand brand--footer" aria-label="AVRE Studio - Voltar ao topo">
+            <img src="assets/avre-logo.png" alt="AVRE" class="brand-logo brand-logo--footer" width="114" height="26" decoding="async" />
+            <span class="brand-sub brand-sub--footer brand-sub--studio">Studio</span>
+          </a>
+          <p class="footer-tagline">
+            Criação de sites modernos, rápidos e estratégicos para empresas, lojas e estabelecimentos que buscam presença digital de alto padrão.
+          </p>
+          <p class="footer-location">Rio de Janeiro • Brasil</p>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-col-title">AVRE Studio</h4>
+          <ul class="footer-links">
+            <li><a href="#top">Visão Geral</a></li>
+            <li><a href="#beneficios">Benefícios e Diferenciais</a></li>
+            <li><a href="#solucoes">Site Essencial &amp; Site Pro</a></li>
+            <li><a href="#faq">Perguntas Frequentes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-col-title">Ecossistema AVRE</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">AVRE Intelligence (IA no WhatsApp)</a></li>
+            <li><a href="index.html#planos">Planos de Automação IA</a></li>
+            <li><a href="#orcamento">Solicitar Criação de Site</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-col-title">Contato Direto</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/5521979284282" target="_blank" rel="noopener noreferrer">(21) 97928-4282 (WhatsApp)</a></li>
+            <li><a href="mailto:contato.avreintelligence@gmail.com">contato.avreintelligence@gmail.com</a></li>
+            <li><a href="#orcamento">Pedir Orçamento</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="currentYear">2026</span> AVRE Studio • Uma vertente AVRE Intelligence. Todos os direitos reservados.
+        </p>
+        <div class="legal-notices">
+          <span>Criação Assistida &amp; Projeto Sob Medida</span>
+          <span class="legal-dot" aria-hidden="true">•</span>
+          <a href="index.html">AVRE Intelligence</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
