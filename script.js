@@ -153,15 +153,16 @@ document.addEventListener('DOMContentLoaded', () => {
     { passive: true }
   );
 
-  // 6. Pre-select Plan when clicking Growth button
+  // 6. Pre-select Plan when clicking Starter or Growth buttons
   const planSelectButtons = document.querySelectorAll('[data-plan-select]');
   const interestSelect = document.getElementById('interestPlan');
   const companyInput = document.getElementById('companyName');
 
   planSelectButtons.forEach((button) => {
     button.addEventListener('click', () => {
-      if (interestSelect) {
-        interestSelect.value = 'Plano Growth (R$ 697/mês)';
+      const targetPlan = button.getAttribute('data-plan-select');
+      if (interestSelect && targetPlan) {
+        interestSelect.value = targetPlan;
       }
       if (companyInput) {
         setTimeout(() => companyInput.focus({ preventScroll: true }), 450);
@@ -169,7 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 7. Executive Contact Form Handling & Phone Mask
+  // 7. Executive Contact Form Handling & Phone Mask (WhatsApp Direct Close)
   const contactForm = document.getElementById('executiveContactForm');
   const formFeedback = document.getElementById('formFeedback');
   const phoneInputs = document.querySelectorAll('#contactPhone, #studioPhone');
@@ -205,8 +206,19 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
+      const lines = [
+        'Olá! Quero contratar a *AVRE Intelligence* para a minha empresa.',
+        '',
+        `*Empresa:* ${companyName}`,
+        `*Responsável:* ${contactName}`,
+        `*WhatsApp:* ${contactPhone}`,
+        `*Plano escolhido:* ${interestPlan}`,
+      ];
+
+      const waUrl = `https://wa.me/5521979284282?text=${encodeURIComponent(lines.join('\n'))}`;
       formFeedback.style.color = '#93c5fd';
-      formFeedback.textContent = `Solicitação recebida para ${companyName} (${interestPlan}). Nossa equipe executiva entrará em contato pelo número informado.`;
+      formFeedback.textContent = `Solicitação preparada para ${companyName} (${interestPlan}). Abrindo o WhatsApp da AVRE Intelligence...`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
       contactForm.reset();
     });
   }
