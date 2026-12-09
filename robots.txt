@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avreintelligence.app/sitemap.xml
